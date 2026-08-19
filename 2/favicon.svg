@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" style="fill:oklch(.08 0 0)"/>
+  <rect x="8" y="8" width="20" height="48" style="fill:oklch(.73 .19 140)"/>
+  <path d="M35 8h21v10H45v9h10v10H45v9h11v10H35z" style="fill:oklch(1 0 0)"/>
+</svg>
